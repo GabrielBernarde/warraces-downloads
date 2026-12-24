@@ -7,10 +7,10 @@ Instalador e atualizações de teste do WarRaces para Windows e Android.
 <a id="celular-android"></a>
 ### 📱 Celular (Android)
 
-**[Baixar o WarRaces para Android (APK) — versão 0.1.62](https://github.com/GabrielBernarde/warraces-downloads/releases/download/android-preview-20261223-2030/WarRaces-preview-2030.apk)**
+**[Baixar o WarRaces para Android (APK) — versão 0.1.63](https://github.com/GabrielBernarde/warraces-downloads/releases/download/android-preview-20261224-2031/WarRaces-preview-2031.apk)**
 
 1. Toque no link acima e espere o download terminar.
-2. Abra o **Gerenciador de arquivos → Downloads** e toque em `WarRaces-preview-2030.apk`.
+2. Abra o **Gerenciador de arquivos → Downloads** e toque em `WarRaces-preview-2031.apk`.
 3. Se o Android pedir, permita instalar desta origem e volte ao arquivo.
 
 > ⚠️ No celular, **não** baixe o `Instalar-WarRaces.exe` nem o `.zip` da versão de computador: o Android não sabe abri-los e pode oferecer outro aplicativo (por exemplo, o do banco) para "abrir" o arquivo.
